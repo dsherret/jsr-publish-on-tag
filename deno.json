@@ -1,8 +1,20 @@
 {
   "name": "@david/publish-on-tag",
   "exports": "./src/main.ts",
+  "tasks": {
+    "generate": "deno run -A gagen"
+  },
+  "publish": {
+    "exclude": [
+      ".github"
+    ]
+  },
+  "exclude": [
+    ".github/workflows/*.generated.yml"
+  ],
   "imports": {
     "@std/assert": "jsr:@std/assert@1",
-    "@std/semver": "jsr:@std/semver@1"
+    "@std/semver": "jsr:@std/semver@1",
+    "gagen": "npm:gagen@^0.10.0"
   }
 }
