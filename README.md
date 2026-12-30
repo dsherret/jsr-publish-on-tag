@@ -34,8 +34,9 @@ Currently only works on GHA (PRs welcome for other CIs).
      # run: deno run -A @david/publish-on-tag --allow-slow-types
    ```
 
-   For an example, see the [ci.yml](./.github/workflows/ci.yml) file in this
-   repository.
+   For an example, see the
+   [publish.generated.yml](./.github/workflows/publish.generated.yml) file in
+   this repository.
 
 1. Ensure your workflow has sufficient permissions to publish (see
    [JSR's publishing instructions](https://jsr.io/docs/publishing-packages#publishing-from-github-actions)):

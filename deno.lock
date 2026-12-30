@@ -1,10 +1,11 @@
 {
-  "version": "4",
+  "version": "5",
   "specifiers": {
     "jsr:@std/assert@1": "1.0.8",
     "jsr:@std/internal@^1.0.5": "1.0.5",
     "jsr:@std/semver@1": "1.0.3",
-    "npm:@types/node@*": "18.16.19"
+    "npm:@types/node@*": "18.16.19",
+    "npm:gagen@0.10": "0.10.0"
   },
   "jsr": {
     "@std/assert@1.0.8": {
@@ -23,12 +24,17 @@
   "npm": {
     "@types/node@18.16.19": {
       "integrity": "sha512-IXl7o+R9iti9eBW4Wg2hx1xQDig183jj7YLn8F7udNceyfkbn1ZxmzZXuak20gR40D7pIkIY1kYGx5VIGbaHKA=="
+    },
+    "gagen@0.10.0": {
+      "integrity": "sha512-0nbZPiM+XTAAJMUZNR5xaT7RDjG9ceoiCvKu1K8kOh2/wHthKAjp7YhMH7AV/taTp7dzDoN1cPTIwOmax7wV4g==",
+      "bin": true
     }
   },
   "workspace": {
     "dependencies": [
       "jsr:@std/assert@1",
-      "jsr:@std/semver@1"
+      "jsr:@std/semver@1",
+      "npm:gagen@0.10"
     ]
   }
 }
